@@ -1,0 +1,169 @@
+/* 배우 윤규미 — 윅스 사이트(jihyeqoo.wixsite.com/younkyumi)를 그대로 옮긴 판
+   데스크톱: 가운데 980px 판 / 폰: 윅스처럼 320px 판을 화면 폭에 맞춰 키움 (js/site.js) */
+
+@font-face{font-family:"BM Hanna";src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_seven@1.0/BMHANNAPro.woff") format("woff");font-display:swap}
+
+:root{
+  --orange:#E39D4D; --red:#8B0000; --mark:#FFE57F; --teal:#2C6F78;
+  --kr-body:"Nanum Gothic","나눔고딕",sans-serif;
+  --hanna:"BM Hanna","Nanum Gothic",sans-serif;
+  --osc:"Open Sans",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#fff;color:#000;font-family:Overlock,var(--kr-body);-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+img{display:block}
+.site{position:relative;min-width:980px;overflow:hidden}
+
+/* ---------- 머리 ---------- */
+.hdr{position:relative;z-index:2;height:113px;background:#fff}
+.hdr .in{position:relative;width:980px;height:113px;margin:0 auto}
+.logo{position:absolute;left:5px;top:34px;width:382px;margin:0;text-align:center;
+  font:normal 34px/1.2 "Times New Roman",Times,serif;letter-spacing:.1em;color:#605E5E;white-space:nowrap}
+.logo-sub{position:absolute;left:114px;top:77px;width:204px;margin:0;text-align:right;
+  font:12px/1.2 var(--kr-body);letter-spacing:.2em;color:#000;white-space:nowrap}
+.menu{position:absolute;left:106px;top:49px;width:850px;height:36px;display:flex;justify-content:flex-end;margin:0;padding:0;list-style:none}
+.menu li{display:flex}
+.menu li+li{border-left:1px solid rgba(44,111,120,.85)}
+.menu a{display:flex;align-items:center;height:36px;padding:0 15px;font:13px/1 Overlock,sans-serif;color:#000;letter-spacing:0;transition:color .2s}
+.menu a:hover,.menu a.on{color:var(--teal)}
+.burger{display:none}
+
+/* ---------- 발 ---------- */
+.ftr{position:relative;z-index:2;height:79px;background:#fff}
+.ftr p{position:absolute;left:50%;top:29px;width:400px;margin:0 0 0 -200px;text-align:center;font:13px/1.4 Overlock,sans-serif;color:#000}
+
+/* ---------- MAIN ---------- */
+.main-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.main-bg img{width:100%;height:100%;object-fit:contain;object-position:50% 50%}
+.home{position:relative;z-index:1;width:980px;height:1608px;margin:0 auto}
+.wordmark{position:absolute;left:519.5px;top:764px;width:412px;height:auto}
+
+/* ---------- YOUNKYUMI (프로필) ---------- */
+.profile{position:relative;width:980px;margin:0 auto;min-height:4777px}
+.p-photo{position:absolute;left:28px;top:69px;width:428px;height:599px;object-fit:cover}
+.p-right{position:relative;margin-left:499px;width:481px;padding-top:69px;padding-bottom:83px}
+.p-name{margin:0 0 0 40px;width:424px;height:111px;text-align:center;font:normal 79px/normal var(--hanna);color:#000}
+.p-aka{margin:0 0 0 40px;width:424px;min-height:74px;text-align:center;font:normal 24px/normal var(--hanna);color:#000}
+.cv{font:normal 18px/23px var(--kr-body);letter-spacing:.12em;color:#000;white-space:pre;word-break:keep-all}
+html.m .cv{white-space:pre-wrap}
+.cv ul{margin:0;padding:0 0 0 33px;font-family:var(--hanna)}
+.cv ul li{margin:0 0 25px;line-height:25px}
+.cv ul li span{font-family:var(--kr-body)}
+.cv .blank{height:23px}
+.cv .lab{margin-left:26px}
+.cv .lab span{background:var(--orange)}
+.cv .h{padding-left:46px}
+.cv .h .cont{display:block;padding-left:59px}
+.cv .s{padding-left:105px}
+.cv .deep .h{padding-left:65px}
+.cv .deep .s{padding-left:137px}
+.cv .orange .h{color:var(--orange)}
+.cv .r{color:var(--red)}
+.cv mark{background:var(--mark);color:inherit}
+.cv .k{color:#000}
+
+.contact{position:absolute;left:28px;top:821px;width:428px}
+.contact h2{margin:0;font:300 26px/1.4 var(--osc);font-stretch:75%;letter-spacing:normal}
+.contact p{margin:0;font:15px/1.4 Overlock,sans-serif}
+.contact .gap{height:21px}
+.contact .gap2{height:14px}
+.insta{position:absolute;left:350px;top:26px;width:70px;height:70px}
+.insta img{width:70px;height:70px}
+.form{position:relative;margin-top:28px;width:428px;height:139px}
+.form input,.form textarea{position:absolute;margin:0;padding:3px 5px;border:1px solid #000;border-radius:0;background:#F8F8F8;
+  font:12px/1.4 var(--kr-body);color:#000;outline:none;resize:none}
+.form input::placeholder,.form textarea::placeholder{color:#000;opacity:1}
+.form input:focus,.form textarea:focus{background:#F8F8F8}
+.f-name{left:0;top:0;width:214px;height:26px}
+.f-mail{left:0;top:30px;width:214px;height:26px}
+.f-subj{left:0;top:60px;width:214px;height:26px}
+.f-msg{left:217px;top:0;width:210px;height:86px}
+.f-ok{position:absolute;left:0;top:90px;width:341px;margin:0;font:14px/1.4 Helvetica,Arial,sans-serif;color:#BADA55;visibility:hidden}
+.f-ok.show{visibility:visible}
+.f-send{position:absolute;left:390px;top:90px;width:38px;height:28px;border:0;background:#000;color:#F8F8F8;font:15px/1 Overlock,sans-serif;cursor:pointer;padding:0}
+.f-send:hover{background:#000;color:#F8F8F8}
+
+/* ---------- PHOTO ---------- */
+.photos{position:relative;width:980px;margin:0 auto;min-height:2622px}
+.masonry{position:relative;left:3px;top:7px;width:980px;display:flex;gap:13px;align-items:flex-start}
+.masonry .col{flex:1;display:flex;flex-direction:column;gap:13px;min-width:0}
+.masonry a{display:block;box-shadow:0 1px 3px 0 rgba(0,0,0,.33);cursor:zoom-in;background:#eee}
+.masonry img{width:100%;height:auto}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(255,255,255,.96);display:none;align-items:center;justify-content:center}
+.lb.open{display:flex}
+.lb img{max-width:calc(100vw - 160px);max-height:calc(100vh - 80px);box-shadow:0 1px 6px rgba(0,0,0,.25)}
+.lb button{position:absolute;border:0;background:none;cursor:pointer;color:#2F2E2E;font:300 44px/1 var(--osc);padding:16px}
+.lb .x{top:10px;right:14px;font-size:36px}
+.lb .pv{left:10px;top:50%;transform:translateY(-50%)}
+.lb .nx{right:10px;top:50%;transform:translateY(-50%)}
+
+/* ---------- VIDEO ---------- */
+.videos{position:relative;width:980px;margin:0 auto;min-height:1210px;padding:40px 0 80px 28px;
+  display:grid;grid-template-columns:repeat(3,285px);column-gap:33px;row-gap:54px;align-content:start}
+.v{width:285px}
+.v .frame{width:285px;height:200px;background:#000}
+.v iframe{width:100%;height:100%;border:0;display:block}
+.v p{margin:6px 0 0;text-align:right;font:15px/1.4 var(--kr-body);color:#000;white-space:nowrap}
+
+/* =========================================================
+   폰 (윅스 모바일 판: 320px 폭 기준)
+   ========================================================= */
+html.m .site{min-width:0;width:320px}
+html.m .hdr,html.m .hdr .in{height:50px;width:320px}
+html.m .logo{left:6px;top:15px;width:177px;font-size:16px;line-height:19px}
+html.m .logo-sub{left:127px;top:17px;width:131px;font-size:13px;line-height:16px}
+html.m .menu{display:none}
+html.m .burger{display:block;position:absolute;left:280px;top:5px;width:36px;height:36px;border:1px solid #000;border-radius:5px;background:#fff;padding:0;cursor:pointer}
+html.m .burger i{position:absolute;left:7px;right:7px;height:3px;background:#000;border-radius:1px}
+html.m .burger i:nth-child(1){top:9px} html.m .burger i:nth-child(2){top:16px} html.m .burger i:nth-child(3){top:23px}
+html.m .mnav{display:none;position:absolute;z-index:20;left:0;right:0;top:50px;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.25);margin:0;padding:6px 0;list-style:none}
+html.m .mnav.open{display:block}
+html.m .mnav a{display:block;padding:12px 20px;text-align:center;font:16px/1 Overlock,sans-serif;color:#000}
+html.m .mnav a.on{color:var(--teal)}
+.mnav{display:none}
+
+html.m .ftr{height:51px}
+html.m .ftr p{left:54px;top:0;width:211px;margin:0;font-size:14px}
+
+html.m .home{width:320px;height:453px}
+html.m .main-bg img{height:auto;object-fit:fill}
+html.m .wordmark{left:170px;top:180px;width:114px}
+
+html.m .profile{width:320px;min-height:0;display:flex;flex-direction:column;padding-bottom:30px}
+html.m .p-photo{position:static;margin:10px 20px 0;width:280px;height:395px}
+html.m .p-right{margin:0;width:320px;padding:21px 0 0;display:contents}
+html.m .p-name{order:2;margin:21px 20px 10px;width:280px;height:59px;font-size:43px;line-height:59px}
+html.m .p-aka{order:3;margin:0 20px 10px;width:280px;min-height:0;font-size:24px}
+html.m .cv{order:4;width:320px;font-size:12px;line-height:17px;letter-spacing:.12em;margin-bottom:30px}
+html.m .cv ul{padding-left:22px}
+html.m .cv ul li{margin-bottom:17px}
+html.m .cv .blank{height:17px}
+html.m .cv .lab{margin-left:0}
+html.m .cv .h{padding-left:30px}
+html.m .cv .h .cont{padding-left:40px}
+html.m .cv .s{padding-left:70px}
+html.m .cv .deep .h{padding-left:43px}
+html.m .cv .deep .s{padding-left:91px}
+html.m .contact{order:5;position:relative;left:16px;top:0;width:280px}
+html.m .contact h2{margin-left:4px}
+html.m .contact p{margin-left:4px}
+html.m .insta{left:210px;top:14px}
+html.m .form{margin-top:48px;width:280px;height:360px}
+html.m .form input,html.m .form textarea{font-size:16px;padding:6px 8px;left:0;width:280px}
+html.m .f-name{top:0;height:45px} html.m .f-mail{top:60px;height:45px} html.m .f-subj{top:120px;height:45px}
+html.m .f-msg{top:180px;height:130px}
+html.m .f-ok{top:318px;width:185px}
+html.m .f-send{left:239px;top:318px;width:41px;height:31px}
+
+html.m .photos{width:320px;min-height:0;padding:10px 20px 20px}
+html.m .masonry{left:0;top:0;width:280px;gap:4px}
+html.m .masonry .col{gap:4px}
+html.m .lb img{max-width:calc(100vw - 20px);max-height:calc(100vh - 100px)}
+html.m .lb .pv,html.m .lb .nx{top:auto;bottom:10px;transform:none}
+
+html.m .videos{width:320px;min-height:0;padding:20px 20px 40px;grid-template-columns:280px;row-gap:14px}
+html.m .v{width:280px}
+html.m .v .frame{width:280px}
+html.m .v p{margin-top:10px}
