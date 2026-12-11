@@ -128,7 +128,9 @@ function renderVideos(d) {
     var id = encodeURIComponent(v['유튜브']);
     h += '<div class="v"><div class="frame"><iframe src="https://www.youtube.com/embed/' + id +
       '?rel=0' + (v['자동재생'] ? '&autoplay=1&mute=1' : '') + '" title="' + esc(v['설명']) + '" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p>' +
-      esc(v['설명']) + '</p></div>';
+      esc(v['설명']) + '</p>' +
+      (v['링크'] ? '<a class="more" href="' + esc(v['링크']) + '" target="_blank" rel="noopener">' + esc(v['링크글'] || '더 보기') + ' →</a>' : '') +
+      '</div>';
   });
   box.innerHTML = h;
 }
