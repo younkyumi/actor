@@ -70,7 +70,11 @@ function renderProfile(d) {
   m.textContent = c['메일']; m.href = 'mailto:' + c['메일'];
   var tel = document.querySelector('.c-tel');
   if (c['전화']) tel.textContent = 'Tel: ' + c['전화'];
-  else { tel.style.display = 'none'; document.querySelector('.contact .gap2').style.display = 'none'; }
+  else tel.style.display = 'none';
+  var lin = document.querySelector('.c-in');
+  if (c['링크드인']) lin.querySelector('a').href = c['링크드인'];
+  else lin.style.display = 'none';
+  if (!c['전화'] && !c['링크드인']) document.querySelector('.contact .gap2').style.display = 'none';
   document.querySelector('.insta').href = c['인스타그램'];
   document.querySelector('.form').setAttribute('data-to', c['메일']);
 }
